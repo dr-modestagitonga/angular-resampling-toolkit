@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "angular-resampling-toolkit"
+version = "1.0.0"
+description = "Resampling vibration by shaft angle so bearing faults can be found when speed changes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Modesta Gitonga" }]
+keywords = ["order-tracking", "vibration-analysis", "signal-processing", "rotating-machinery", "condition-monitoring", "mechanical-engineering", "python"]
+dependencies = ["numpy>=1.24", "scipy>=1.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4", "matplotlib>=3.8"]
+
+[project.urls]
+Repository = "https://github.com/dr-modestagitonga/angular-resampling-toolkit"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["angular_resampling"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]
