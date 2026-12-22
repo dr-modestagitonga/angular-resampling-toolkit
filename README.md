@@ -64,7 +64,7 @@ This project relates to bearing diagnosis under changing speed, part of my MSc a
 ## Author
 
 **Dr. Modesta Gitonga**, Senior Lecturer in Mechanical Engineering, JKUAT, Kenya
-[GitHub](https://github.com/dr-modestagitonga) · [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
+[ORCID](https://orcid.org/0009-0000-1687-0674) · [GitHub](https://github.com/dr-modestagitonga) · [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
 
 Code, tests and documentation were prepared with help from Claude, an AI assistant by Anthropic. The author is responsible for the work.
 
